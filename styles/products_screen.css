@@ -1,0 +1,170 @@
+/* Page layout */
+/* .products-page {
+    padding: 10px 0 120px;
+} */
+
+/* Title center */
+/* .products-page .title {
+    text-align: center !important;
+    margin: 0 auto 40px auto !important;  
+    font-size: 32px;
+    font-weight: 600;
+    width: 100%;
+} */
+
+/* Center the grid */
+/* .products-page .grid-center {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+} */
+
+/* Product grid */
+/* .products-page .grid-6 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 5px;                
+    width: 100%;
+    max-width: 900px;
+    justify-items: center;    
+    justify-content: center; 
+} */
+
+
+/* ===== Vertical Rectangle Card (Smaller) ===== */
+/* .products-page .product-card {
+    width: 70%;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 10px;
+    transition: 0.25s;
+} */
+
+/* .products-page .product-card:hover {
+    transform: translateY(-5px);
+} */
+
+/* Top image — full coverage */
+/* .products-page .product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+} */
+
+/* Text inside */
+/* /* Page Layout */
+.products-page {
+    padding: 30px 0 120px;
+}
+
+/* Title + Sorting box alignment */
+/* make header and grid share the same width and centering */
+.products-header,
+.products-grid {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto; /* centers the container on the page */
+}
+
+/* header layout: title at start, controls at end */
+.products-header {
+    display: flex;
+    align-items: center;
+    gap: 875px;
+    padding: 18px 0 0; /* optional spacing above grid */
+}
+
+/* ensure title does not expand and remains left-aligned */
+.products-header .title {
+    margin: 0;
+    padding: 0;
+    font-size: 30px;
+    font-weight: 600;
+    text-align: left;       /* explicit left alignment */
+    flex: 0 0 auto;         /* do NOT grow — stays at its content width */
+}
+
+/* push controls to the far right */
+.products-header .controls {
+    margin-left: auto;      /* pushes the controls to the right */
+    display: flex;
+    align-items: center;
+}
+
+/* style the select */
+.sort-box {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+/* Product Grid */
+.products-grid {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* Product Card */
+.product-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: 0.25s ease;
+    text-align: start;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Product Image */
+.product-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+
+/* Title */
+.product-card h3 {
+    font-size: 16px;
+    margin-top: 2px;
+}
+
+/* Price */
+.product-card .price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ff6600;
+    margin-top: 2px;
+    margin-left: 5px;
+}
+/* Image box to control layout */
+.img-box {
+    width: 100%;
+    height: 230px;            /* fixed height for all products */
+    overflow: hidden;         /* hides the extra zoomed area */
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* Image covers properly inside box */
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;        /* PERFECT FIX */
+    display: block;
+}

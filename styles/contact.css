@@ -1,0 +1,129 @@
+/* CONTACT HERO */
+.contact-hero {
+    background: linear-gradient(to right, #fafafa, #ffffff);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.contact-hero h1 {
+    font-size: 42px;
+    font-weight: 600;
+    color: #111;
+}
+
+.contact-hero p {
+    font-size: 18px;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* CONTACT MAIN */
+.contact-section {
+    padding: 70px 20px;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.info-box {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.info-box h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.info-box p {
+    color: #555;
+}
+
+/* RIGHT SIDE: FORM */
+.contact-form {
+    flex: 1;
+    min-width: 350px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.input-group textarea {
+    height: 130px;
+    resize: none;
+}
+
+/* BUTTON */
+.contact-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    background: #ff5722;
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #e64918;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+}
